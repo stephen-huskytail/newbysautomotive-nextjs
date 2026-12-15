@@ -29,6 +29,79 @@ export type Article = {
 
 export const articles: Article[] = [
 {
+  "slug": "power-steering-fluid-leak",
+  "title": "Power Steering Fluid Leak: Signs, Causes and What to Do",
+  "excerpt": "Found a puddle or hear a whine when you turn? Learn the signs of a power steering fluid leak, what causes it and what to do next.",
+  "date": "2026-12-15",
+  "readMins": 7,
+  "photo": "/photos/blog/power-steering-fluid-leak.webp",
+  "photoAlt": "Amber fluid spot on a concrete driveway",
+  "body": [
+    {
+      "type": "h",
+      "text": "Does your car even use power steering fluid?"
+    },
+    {
+      "type": "h",
+      "text": "What are the signs of a power steering fluid leak?"
+    },
+    {
+      "type": "h",
+      "text": "How do you tell power steering fluid from other leaks?"
+    },
+    {
+      "type": "h",
+      "text": "What causes power steering fluid to leak?"
+    },
+    {
+      "type": "h",
+      "text": "Can you keep driving with a power steering fluid leak?"
+    },
+    {
+      "type": "h",
+      "text": "What should you do if you find a leak?"
+    },
+    {
+      "type": "h",
+      "text": "Hard steering is not always a leak"
+    },
+    {
+      "type": "h",
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "h",
+      "text": "Get your power steering checked in Henderson"
+    },
+    {
+      "type": "h",
+      "text": "Sources"
+    }
+  ],
+  "html": "<p>By the Newby's Automotive Center team. Published: December 15, 2026.</p>\n<p>A power steering fluid leak usually shows up as an oily puddle under the car, a whine when you turn, or steering that feels heavy at low speeds. If your car uses fluid, follow its manual to check the level and book an inspection. If steering becomes hard, stop safely; lost power assist calls for transport. Newby's offers <a href=\"https://www.newbysautomotive.com/services/suspension-steering\">power steering repair</a> in Henderson.</p>\n<aside><p><strong>Key takeaways</strong></p>\n<ul>\n<li>First confirm your car uses fluid. Ford notes that many newer vehicles have electric power steering and use no power steering fluid.</li>\n<li>AAA lists three warning signs: fluid under the car, whining or groaning when you turn at low speed, and steering that feels stiff.</li>\n<li>Color alone does not prove the source. Power steering fluid and transmission fluid can both look red.</li>\n<li>Never fill the reservoir past the max line. AAA says overfilling can damage the system's seals.</li>\n<li>If the steering wheel loses its power assist, do not keep driving it. Have the car transported for service.</li>\n</ul></aside>\n<h2 id=\"does-your-car-even-use-power-steering-fluid\">Does your car even use power steering fluid?</h2>\n<p>Not every car does. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ford.com/support/how-tos/owner-resources/vehicle-maintenance/how-do-i-add-power-steering-fluid/\">Ford explains</a> that many newer vehicles are equipped with electric power-assist steering and do not use power steering fluid, while some older vehicles still need it.</p>\n<p>Your owner's manual settles the question. Look in the maintenance and specifications section for a power steering fluid type. If the manual lists none and you find no power steering reservoir under the hood, the puddle under your car is probably something else, and a technician should trace it.</p>\n<h2 id=\"what-are-the-signs-of-a-power-steering-fluid-leak\">What are the signs of a power steering fluid leak?</h2>\n<p>AAA groups the warning signs into what you see, what you hear and what you feel. In <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/warning-signs-of-a-power-steering-leak\">AAA's guide to power steering leaks</a>, the signs are:</p>\n<ul>\n<li><strong>What you see:</strong> pink- or amber-toned fluid pooled under the vehicle, which may point to a leak in the reservoir or the hoses running to and from it.</li>\n<li><strong>What you hear:</strong> whining, groaning or grinding when you turn at low speeds, which can mean low or dirty fluid. AAA adds that a high-pitched squeal right after you start the car usually signals a worn belt instead.</li>\n<li><strong>What you feel:</strong> stiffness in the steering wheel that starts at low speeds and then fades away.</li>\n</ul>\n<p>Ford gives a similar rule of thumb: a groaning or whining noise when you turn, or a steering wheel that is very hard to turn, usually means the power steering system needs service.</p>\n<h2 id=\"how-do-you-tell-power-steering-fluid-from-other-leaks\">How do you tell power steering fluid from other leaks?</h2>\n<p>Start with location, then look closer. AAA's <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/identify-leaks-like-a-pro\">guide to identifying car leaks</a> suggests dabbing the spot with a clean paper towel so you can see the color and smell the fluid, and noting where the drip sits under the car. You can often match that spot to the diagrams in your owner's manual.</p>\n<p>Color helps, but it is not proof. AAA sources describe power steering fluid as clear with a pink or amber tint when fresh, as clear to amber and slightly oily, or as a shade of red. The same AAA leak guide points out that transmission fluid is also normally red. That overlap is why a technician checks the reservoir level and the hoses instead of guessing from the color of a puddle.</p>\n<p>One rule comes before all others. AAA says that if a leak smells like gasoline, you should not drive the car at all. Call a professional instead.</p>\n<figure><img src=\"/photos/blog/power-steering-fluid-leak-fluid-sample.webp\" width=\"1600\" height=\"900\" alt=\"Gloved hand holding a paper towel with an amber-pink fluid sample\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:1rem\" /><figcaption style=\"font-size:0.875rem\">AI-generated illustration</figcaption></figure>\n<h2 id=\"what-causes-power-steering-fluid-to-leak\">What causes power steering fluid to leak?</h2>\n<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.aaa.com/autorepair/articles/13-common-car-problems-explained\">AAA Automotive</a> says worn hoses or a leaking power steering pump often cause power steering fluid leaks. AAA's leak guide also points to the reservoir and the hoses connected to it as places to look.</p>\n<p>Fluid condition matters too. AAA notes that fresh fluid darkens over time as it picks up dirt and debris, and that fluid that looks brown or black calls for a system flush and fresh fluid. If your car's pump is the problem, our <a href=\"https://www.newbysautomotive.com/car-care-tips/quick-guide-to-replacing-your-power-steering-pump-to-control-your-vehicle\">guide to replacing a power steering pump</a> explains what that repair involves.</p>\n<h2 id=\"can-you-keep-driving-with-a-power-steering-fluid-leak\">Can you keep driving with a power steering fluid leak?</h2>\n<p>It depends on how the steering feels. AAA's leak guide says a drop or two of fluid is not a reason to panic, especially on an older car, but you should watch it so it does not turn into a bigger problem. A puddle that grows, or steering that is getting harder to turn, is a different story.</p>\n<p>AAA Automotive says low power steering fluid can make steering difficult, especially at low speeds, and can eventually damage the power steering pump. Ford advises that if the steering wheel has lost all power assist, the vehicle should be transported for service. AAA notes that without power assist, turning at low speeds, such as when parking, takes considerable effort. Treat heavy steering as a sign to stop and schedule service.</p>\n<h2 id=\"what-should-you-do-if-you-find-a-leak\">What should you do if you find a leak?</h2>\n<p>A quick check gives the technician useful information. Use this checklist before you call:</p>\n<ol>\n<li><strong>Confirm the system type.</strong> Check your owner's manual for a power steering fluid specification.</li>\n<li><strong>Park safely.</strong> Ford's steps call for a level surface and the parking brake set, with loose clothing and hands away from the cooling fans, which can turn on by themselves.</li>\n<li><strong>Check the level.</strong> Follow your owner's manual for the checking procedure and required fluid temperature. Depending on the reservoir, you either pull a dipstick or read the MIN and MAX lines on the outside.</li>\n<li><strong>Top off carefully, if needed.</strong> Use the fluid your manual specifies, add it in small amounts and check after each one. AAA warns that overfilling can build up pressure that damages the system's seals.</li>\n<li><strong>Note what you noticed.</strong> Where the drip was, its color, any noise when turning and when the steering feels heavy.</li>\n</ol>\n<p>Topping off is a stopgap, not a repair. If the level drops again, the leak is still there, and the source needs to be found.</p>\n<figure><img src=\"/photos/blog/power-steering-fluid-leak-fluid-reservoir.webp\" width=\"1600\" height=\"900\" alt=\"Translucent fluid reservoir with a black cap in an engine bay\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:1rem\" /><figcaption style=\"font-size:0.875rem\">AI-generated illustration</figcaption></figure>\n<h2 id=\"hard-steering-is-not-always-a-leak\">Hard steering is not always a leak</h2>\n<p>Low fluid is only one reason steering can feel heavy or off, so a technician checks more than the reservoir. For other causes, read <a href=\"https://www.newbysautomotive.com/car-care-tips/reasons-why-it-may-be-difficult-to-steer-your-vehicle\">why it may be difficult to steer your vehicle</a>.</p>\n<p>Newby's suspension and steering page lists loose or wandering steering as a sign you may need service, and power steering repair as one of the services included.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2>\n<h3>What color is power steering fluid?</h3>\n<p>AAA describes fresh power steering fluid as clear with a pink or amber tint, and other AAA guides call it clear to amber or a shade of red. It darkens with use. Because transmission fluid can also be red, the reservoir level is only a clue. Have a technician identify the leaking system.</p>\n<h3>Why does my steering whine when I turn?</h3>\n<p>AAA says whining, groaning or grinding when you turn at low speeds can indicate low or dirty power steering fluid. A high-pitched squeal right after starting the car usually points to a worn belt instead. Either way, have the system checked.</p>\n<h3>Can I just keep adding power steering fluid?</h3>\n<p>Adding fluid to the correct mark can help in the short term, but it does not fix the leak. Never fill past the max line, because AAA says overfilling can damage the seals. If you keep needing to add fluid, have the leak traced.</p>\n<h3>Do electric power steering systems leak fluid?</h3>\n<p>Ford says many newer vehicles with electric power-assist steering do not use power steering fluid. If your manual shows no power steering fluid, a puddle under the car is likely coming from another system, so have a technician identify it.</p>\n<h2 id=\"get-your-power-steering-checked-in-henderson\">Get your power steering checked in Henderson</h2>\n<p>If you have found a puddle, hear a whine when you turn, or your steering feels heavier than it should, call Newby's Automotive Center at <a href=\"tel:+17028979667\">(702) 897-9667</a> or <a href=\"https://www.newbysautomotive.com/contact\">request an appointment</a>. Tell us what you noticed and when, so the technician knows where to start.</p>\n<h2 id=\"sources\">Sources</h2>\n<ul>\n<li>AAA The Extra Mile (Matt Hill, May 10, 2023). Warning Signs of a Power Steering Leak. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/warning-signs-of-a-power-steering-leak\">https://cluballiance.aaa.com/the-extra-mile/advice/car/warning-signs-of-a-power-steering-leak</a> (retrieved 2026-12-01)</li>\n<li>AAA The Extra Mile (November 27, 2019). Identify Car Leaks Like a Pro. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/identify-leaks-like-a-pro\">https://cluballiance.aaa.com/the-extra-mile/advice/car/identify-leaks-like-a-pro</a> (retrieved 2026-12-01)</li>\n<li>AAA Automotive. 13 Common Car Problems Explained. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.aaa.com/autorepair/articles/13-common-car-problems-explained\">https://www.aaa.com/autorepair/articles/13-common-car-problems-explained</a> (retrieved 2026-12-01)</li>\n<li>Ford Motor Company. How Do I Add Power Steering Fluid in My Ford Vehicle? <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ford.com/support/how-tos/owner-resources/vehicle-maintenance/how-do-i-add-power-steering-fluid/\">https://www.ford.com/support/how-tos/owner-resources/vehicle-maintenance/how-do-i-add-power-steering-fluid/</a> (retrieved 2026-12-01)</li>\n<li>Newby's Automotive Center. Suspension &amp; Steering in Henderson, NV. <a href=\"https://www.newbysautomotive.com/services/suspension-steering\">https://www.newbysautomotive.com/services/suspension-steering</a> (retrieved 2026-12-01)</li>\n</ul>\n",
+  "seoTitle": "Power Steering Fluid Leak: Signs, Causes and What to Do",
+  "seoDescription": "Whining when you turn or a puddle under the car? Learn the signs of a power steering fluid leak, what causes it, and what to do next in Henderson.",
+  "schemaType": "BlogPosting",
+  "faqs": [
+    {
+      "question": "What color is power steering fluid?",
+      "answer": "AAA describes fresh power steering fluid as clear with a pink or amber tint, and other AAA guides call it clear to amber or a shade of red. It darkens with use. Because transmission fluid can also be red, the reservoir level is only a clue. Have a technician identify the leaking system."
+    },
+    {
+      "question": "Why does my steering whine when I turn?",
+      "answer": "AAA says whining, groaning or grinding when you turn at low speeds can indicate low or dirty power steering fluid. A high-pitched squeal right after starting the car usually points to a worn belt instead. Either way, have the system checked."
+    },
+    {
+      "question": "Can I just keep adding power steering fluid?",
+      "answer": "Adding fluid to the correct mark can help in the short term, but it does not fix the leak. Never fill past the max line, because AAA says overfilling can damage the seals. If you keep needing to add fluid, have the leak traced."
+    },
+    {
+      "question": "Do electric power steering systems leak fluid?",
+      "answer": "Ford says many newer vehicles with electric power-assist steering do not use power steering fluid. If your manual shows no power steering fluid, a puddle under the car is likely coming from another system, so have a technician identify it."
+    }
+  ]
+},
+{
   "slug": "why-are-my-brakes-squeaking",
   "title": "Why Are My Brakes Squeaking? What the Sound Tells You",
   "excerpt": "Brakes squeak for many reasons. See which squeaks are normal, when a squeal means worn pads, and which sounds need a brake inspection.",
