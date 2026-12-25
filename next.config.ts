@@ -39,6 +39,8 @@ const legacyRedirects = [
 ];
 
 const nextConfig: NextConfig = {
+  // OPS-383: keep title, canonical, description and OG in <head> for every agent (Next streams metadata into <body> on dynamic pages otherwise)
+  htmlLimitedBots: /.*/,
   async redirects() {
     return legacyRedirects.map((r) => ({ ...r, permanent: true }));
   },
