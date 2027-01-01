@@ -18,6 +18,8 @@ export type Article = {
   readMins: number;
   photo: string;
   photoAlt: string;
+  // Shown under the hero image only when set.
+  photoCaption?: string;
   body: Block[];
   // Approved long-form posts preserve rich tables, inline links, and FAQ markup.
   html?: string;
@@ -28,6 +30,80 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+{
+  "slug": "steering-wheel-shakes-when-braking",
+  "title": "Steering Wheel Shakes When Braking? Causes and What to Do",
+  "excerpt": "See what a shaking steering wheel or pulsing pedal in a stop can mean, when it is unsafe, and what to do next.",
+  "date": "2027-01-15",
+  "readMins": 7,
+  "photo": "/photos/blog/steering-wheel-shakes-when-braking.webp",
+  "photoAlt": "Steering wheel and dashboard inside an empty car.",
+  "photoCaption": "AI-generated illustration.",
+  "body": [
+    {
+      "type": "h",
+      "text": "Why does my steering wheel shake when I brake?"
+    },
+    {
+      "type": "h",
+      "text": "Where do you feel the shake? A quick guide"
+    },
+    {
+      "type": "h",
+      "text": "Brake causes: rotors, pads and calipers"
+    },
+    {
+      "type": "h",
+      "text": "When it is not the brakes: tires, alignment and suspension"
+    },
+    {
+      "type": "h",
+      "text": "Is it safe to drive with a shaking steering wheel?"
+    },
+    {
+      "type": "h",
+      "text": "What to tell the technician"
+    },
+    {
+      "type": "h",
+      "text": "How Newby's checks a shake when braking"
+    },
+    {
+      "type": "h",
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "h",
+      "text": "Get a shaking steering wheel checked in Henderson"
+    },
+    {
+      "type": "h",
+      "text": "Sources"
+    }
+  ],
+  "html": "<p>By the Newby's Automotive Center team. Published: January 15, 2027.</p>\n<p>A steering wheel that shakes when you brake can point to uneven brake rotors, a sticking caliper or worn pads. Tire and suspension problems can also cause a shake. When and where you feel it can help a technician narrow down the cause. Newby's <a href=\"https://www.newbysautomotive.com/services/brake-repair\">brake repair service</a> in Henderson checks the whole system.</p>\n<aside><p><strong>Key takeaways</strong></p>\n<ul>\n<li>AAA links shaking that starts when you press the brakes to the rotors, or to a sticking caliper if it happens while slowing down.</li>\n<li>Chevrolet explains how uneven rotor thickness can make the brake pedal pulse and the steering wheel shake.</li>\n<li>AAA says a stuck brake caliper can make your vehicle unsafe to drive, so have it inspected right away.</li>\n<li>Shaking mostly at highway speeds, whether you brake or not, points more toward wheel balance, alignment or suspension.</li>\n<li>New vibration during braking calls for a prompt inspection. If the pedal feels soft or braking feels weak, pull over safely and arrange a tow.</li>\n</ul></aside>\n<h2 id=\"why-does-my-steering-wheel-shake-when-i-brake\">Why does my steering wheel shake when I brake?</h2>\n<p>One possible cause is a brake rotor that varies in thickness around the disc. When you brake, the pads squeeze the rotor. If one spot is thicker, the grip rises and falls as the wheel turns, and you feel it.</p>\n<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.chevrolet.com/certified-service/brakes\">Chevrolet's brake FAQ</a> explains it this way. When a thicker spot of the rotor passes through the caliper, it pushes back against the brake fluid, which you can feel at the brake pedal. That same change in braking force can shake the steering wheel and the seats.</p>\n<p>Many people call this &quot;warped rotors.&quot; AAA uses that term, and says heat from braking over time, depending on how aggressively you drive, can lead to steering wheel shake. Chevrolet adds a detail: the pulsation is not caused by the disc warping itself. Distortion from too much heat, or wheels that were installed and tightened unevenly, can lead to thickness variation over time.</p>\n<h2 id=\"where-do-you-feel-the-shake-a-quick-guide\">Where do you feel the shake? A quick guide</h2>\n<p>Where and when the vibration shows up is one of the best clues you can give a technician. This table sums up what AAA and Chevrolet say about each pattern.</p>\n<table>\n<thead>\n<tr>\n  <th>What you notice</th>\n  <th>Possible cause</th>\n  <th>How soon to act</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n  <td>Steering wheel shakes, and the brake pedal pulses, only when you brake</td>\n  <td>Uneven rotor thickness (&quot;warped rotors&quot;), or worn pads</td>\n  <td>Book service as soon as possible</td>\n</tr>\n<tr>\n  <td>Shake while slowing down, and the car may feel grabby or drag after you let off the brake</td>\n  <td>A sticking brake caliper</td>\n  <td>Have it inspected right away</td>\n</tr>\n<tr>\n  <td>Vibration mostly at highway speeds that fades as you slow down, braking or not</td>\n  <td>Wheels out of balance</td>\n  <td>Book a check soon</td>\n</tr>\n<tr>\n  <td>Shaky steering plus uneven tire wear, or the car pulls to one side</td>\n  <td>Alignment or worn suspension parts</td>\n  <td>Have it inspected promptly</td>\n</tr>\n</tbody>\n</table>\n<p>Some cars have more than one of these at once. That is why a full check of the brakes, tires and suspension is better than guessing at one part.</p>\n<h2 id=\"brake-causes-rotors-pads-and-calipers\">Brake causes: rotors, pads and calipers</h2>\n<figure><img src=\"/photos/blog/steering-wheel-shakes-when-braking-disc-rotor-caliper.webp\" width=\"1600\" height=\"900\" alt=\"Exposed brake rotor and caliper with the wheel removed.\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:1rem\" /><figcaption style=\"font-size:0.875rem\">AI-generated illustration.</figcaption></figure>\n<p><strong>Rotors.</strong> Uneven rotor thickness is one possible brake cause. Chevrolet lists &quot;heat-cracked or worn rotors&quot; and &quot;uneven torque of lug nuts or caliper hardware&quot; among the common causes of brake-pedal pulsation. Rotors also have a minimum thickness, so a technician measures them before deciding what they need.</p>\n<p><strong>Pads.</strong> <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/signs-that-your-brake-pads-need-attention\">AAA's brake pad guide</a> says vibration in the steering or the brake pedal when you brake can be a sign of worn brake pads. It adds that a vibration can also mean warped rotors or other serious brake problems, and that leaving them can lead to more damage and more costly repairs. If your brakes also make noise, our post on <a href=\"https://www.newbysautomotive.com/car-care-tips/why-are-my-brakes-squeaking\">why brakes squeak</a> explains what the different sounds can mean.</p>\n<p><strong>Calipers.</strong> The caliper holds the pads and squeezes them against the rotor. AAA says calipers exposed to a lot of dirt or debris can latch onto the rotor and not let go, or grab the rotor even after you take your foot off the pedal. AAA calls a stuck caliper a reason to have the car inspected immediately.</p>\n<p>For more on how today's brake systems are checked, see our post on <a href=\"https://www.newbysautomotive.com/car-care-tips/exploring-advanced-techniques-in-brake-system-repairs\">advanced techniques in brake system repairs</a>.</p>\n<h2 id=\"when-it-is-not-the-brakes-tires-alignment-and-suspension\">When it is not the brakes: tires, alignment and suspension</h2>\n<figure><img src=\"/photos/blog/steering-wheel-shakes-when-braking-uneven-tire-tread.webp\" width=\"1600\" height=\"900\" alt=\"Close-up of tire tread with scuffing along one shoulder.\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:1rem\" /><figcaption style=\"font-size:0.875rem\">AI-generated illustration.</figcaption></figure>\n<p>If the shake is there at speed even when you are not braking, the brakes may not be the main cause. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/concerned-if-your-steering-wheel-shakes\">AAA's guide to steering wheel shake</a> lists several other causes:</p>\n<ul>\n<li><strong>Wheels out of balance.</strong> The shake is usually worst at highway speeds and eases as you slow down.</li>\n<li><strong>Wheels out of alignment.</strong> Potholes and bumps can throw alignment off, causing a shaking wheel, uneven tire wear and pulling to one side. Our post on <a href=\"https://www.newbysautomotive.com/car-care-tips/symptoms-of-bad-alignment-causes-and-indicators\">signs of bad alignment</a> covers what to look for.</li>\n<li><strong>Worn suspension parts.</strong> AAA calls this one of the most common reasons steering wheels start shaking, as ball joints, tie rods and bushings wear over many miles.</li>\n<li><strong>Flat-spotted tires.</strong> Hard braking or a long time parked can leave flat spots that make the ride bumpy and the steering shaky.</li>\n</ul>\n<p>Newby's <a href=\"https://www.newbysautomotive.com/services/suspension-steering\">suspension and steering service</a> lists &quot;Nose-dives when braking&quot; and &quot;Loose or wandering steering&quot; among its warning signs.</p>\n<h2 id=\"is-it-safe-to-drive-with-a-shaking-steering-wheel\">Is it safe to drive with a shaking steering wheel?</h2>\n<p>Shaking alone gives you too little information to judge whether the car is safe to drive. Arrange a prompt brake inspection if the steering wheel or pedal starts vibrating during a stop. AAA says a sticking caliper can make a vehicle unsafe to drive.</p>\n<p>If the brake pedal feels soft or braking feels weak, <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://mwg.aaa.com/via/car/brake-check-service-tips\">AAA advises arranging a tow</a>. Pull over as soon as you can do so safely. If the car pulls sharply while braking, the shaking worsens suddenly or a brake warning light stays on with the parking brake released, stop somewhere safe and get help before driving farther.</p>\n<h2 id=\"what-to-tell-the-technician\">What to tell the technician</h2>\n<p>A few notes help the shop find the problem faster:</p>\n<ol>\n<li><strong>Where you feel it:</strong> the steering wheel, the brake pedal, the seat, or more than one.</li>\n<li><strong>When it happens:</strong> only when braking, only at highway speed, or both.</li>\n<li><strong>How it started:</strong> after a long downhill drive, hard stops, new tires or recent brake work.</li>\n<li><strong>What else you notice:</strong> noise, pulling to one side, or uneven tire wear.</li>\n</ol>\n<h2 id=\"how-newbys-checks-a-shake-when-braking\">How Newby's checks a shake when braking</h2>\n<p>Newby's brake service page lists &quot;Squealing, grinding or vibration when braking&quot; as a sign you may need brake service, and notes that the team inspects &quot;the entire system — pads, rotors, calipers, lines and ABS.&quot; Services listed include &quot;Full brake system inspection,&quot; &quot;Brake pad &amp; rotor replacement&quot; and &quot;Caliper service &amp; replacement.&quot;</p>\n<p>If the inspection points away from the brakes, the shop's suspension and steering and <a href=\"https://www.newbysautomotive.com/services/wheel-alignment\">wheel alignment</a> services cover the other common causes. For more brake warning signs, read <a href=\"https://www.newbysautomotive.com/car-care-tips/brake-repair-top-common-causes-for-brake-damage\">the top common causes for brake damage</a>.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2>\n<h3>Can bad rotors cause the steering wheel to shake?</h3>\n<p>Yes. Chevrolet explains that uneven rotor thickness can make the steering wheel shake during braking. AAA lists warped rotors as one possible cause. A technician can inspect the brakes and measure the rotors to check.</p>\n<h3>Why does my brake pedal pulse when I stop?</h3>\n<p>Chevrolet explains that a thicker spot on the rotor pushes back against the brake fluid each time it passes through the caliper, which you feel as a pulse in the pedal. The same uneven braking force can also shake the steering wheel and seats.</p>\n<h3>Can a bad alignment cause shaking when braking?</h3>\n<p>AAA says poor alignment can make the steering wheel shake, wear tires unevenly and pull the car to one side. If the shake is there when you are not braking too, alignment, balance or suspension may be part of the cause.</p>\n<h3>Do I always need new rotors when I get new brake pads?</h3>\n<p>Not always. Chevrolet says that if there is no pedal pulsation or steering-wheel vibration during braking and the rotor is still thick enough, it does not need to be replaced. A technician measures the rotors to decide.</p>\n<h2 id=\"get-a-shaking-steering-wheel-checked-in-henderson\">Get a shaking steering wheel checked in Henderson</h2>\n<p>If your steering wheel shakes when you brake, call Newby's Automotive Center at <a href=\"tel:+17028979667\">(702) 897-9667</a> or <a href=\"https://www.newbysautomotive.com/contact\">request an appointment</a>. Tell us where you feel the shake and when it happens, so the technician knows where to start.</p>\n<h2 id=\"sources\">Sources</h2>\n<ul>\n<li>AAA The Extra Mile (Matt Hill, March 25, 2026). Why Your Steering Wheel Shakes: 6 Possible Causes. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/concerned-if-your-steering-wheel-shakes\">https://cluballiance.aaa.com/the-extra-mile/advice/car/concerned-if-your-steering-wheel-shakes</a> (retrieved 2026-12-15)</li>\n<li>AAA The Extra Mile (Matt Hill, July 5, 2023). Signs That Your Brake Pads Need Attention. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/signs-that-your-brake-pads-need-attention\">https://cluballiance.aaa.com/the-extra-mile/advice/car/signs-that-your-brake-pads-need-attention</a> (retrieved 2026-12-15)</li>\n<li>AAA Mountain West Group. Signs Your Brakes Need Service. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://mwg.aaa.com/via/car/brake-check-service-tips\">https://mwg.aaa.com/via/car/brake-check-service-tips</a> (retrieved 2026-12-15)</li>\n<li>Chevrolet Certified Service. Brake Part Service and Repair (Brake FAQs). <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.chevrolet.com/certified-service/brakes\">https://www.chevrolet.com/certified-service/brakes</a> (retrieved 2026-12-15)</li>\n<li>Newby's Automotive Center. Brake Repair &amp; Service in Henderson, NV. <a href=\"https://www.newbysautomotive.com/services/brake-repair\">https://www.newbysautomotive.com/services/brake-repair</a> (retrieved 2026-12-15)</li>\n<li>Newby's Automotive Center. Suspension &amp; Steering in Henderson, NV. <a href=\"https://www.newbysautomotive.com/services/suspension-steering\">https://www.newbysautomotive.com/services/suspension-steering</a> (retrieved 2026-12-15)</li>\n</ul>\n",
+  "seoTitle": "Steering Wheel Shakes When Braking? Causes and What to Do",
+  "seoDescription": "Car shakes when braking? See what a shaking steering wheel or pulsing brake pedal can mean, when it is unsafe, and what to tell your technician.",
+  "schemaType": "BlogPosting",
+  "faqs": [
+    {
+      "question": "Can bad rotors cause the steering wheel to shake?",
+      "answer": "Yes. Chevrolet explains that uneven rotor thickness can make the steering wheel shake during braking. AAA lists warped rotors as one possible cause. A technician can inspect the brakes and measure the rotors to check."
+    },
+    {
+      "question": "Why does my brake pedal pulse when I stop?",
+      "answer": "Chevrolet explains that a thicker spot on the rotor pushes back against the brake fluid each time it passes through the caliper, which you feel as a pulse in the pedal. The same uneven braking force can also shake the steering wheel and seats."
+    },
+    {
+      "question": "Can a bad alignment cause shaking when braking?",
+      "answer": "AAA says poor alignment can make the steering wheel shake, wear tires unevenly and pull the car to one side. If the shake is there when you are not braking too, alignment, balance or suspension may be part of the cause."
+    },
+    {
+      "question": "Do I always need new rotors when I get new brake pads?",
+      "answer": "Not always. Chevrolet says that if there is no pedal pulsation or steering-wheel vibration during braking and the rotor is still thick enough, it does not need to be replaced. A technician measures the rotors to decide."
+    }
+  ]
+},
 {
   "slug": "power-steering-fluid-leak",
   "title": "Power Steering Fluid Leak: Signs, Causes and What to Do",
