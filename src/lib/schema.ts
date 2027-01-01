@@ -1,6 +1,8 @@
-// JSON-LD structured data. Surfacing the verified review base as
-// AggregateRating is the #1 SEO recommendation from the competitor benchmark —
-// it's what feeds Google rich results + AI answers.
+// JSON-LD structured data.
+// HUS-2479 (Stephen, Dec 15 2026): no aggregateRating on the AutoRepair markup.
+// Google ignores self-serving local-business stars and asks sites not to
+// repeat ratings gathered on other websites (SureCritic), and the figure did
+// not match Google Maps. Visible review copy is a separate decision.
 import { site, services, faqs } from "./site";
 
 const ORG_ID = `${site.url}/#business`;
@@ -38,13 +40,6 @@ export function localBusinessSchema() {
         closes: "17:00",
       },
     ],
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: site.reviews.rating,
-      reviewCount: site.reviews.count,
-      bestRating: 5,
-      worstRating: 1,
-    },
     makesOffer: services.map((s) => ({
       "@type": "Offer",
       itemOffered: { "@type": "Service", name: s.name },
