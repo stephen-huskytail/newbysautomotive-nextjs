@@ -18,6 +18,8 @@ export type Article = {
   readMins: number;
   photo: string;
   photoAlt: string;
+  // Shown under the hero image only when set.
+  photoCaption?: string;
   body: Block[];
   // Approved long-form posts preserve rich tables, inline links, and FAQ markup.
   html?: string;
@@ -28,6 +30,76 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+{
+  "slug": "abs-light-on",
+  "title": "ABS Light On? What It Means and When to Stop Driving",
+  "excerpt": "See what an ABS light on your dashboard means, when the red brake light makes it serious, and what to do next.",
+  "date": "2027-01-01",
+  "readMins": 7,
+  "photo": "/photos/blog/abs-light-on.webp",
+  "photoAlt": "Generic amber warning indicator glowing in a car instrument cluster",
+  "photoCaption": "AI-generated general illustration; not a vehicle or repair at Newby’s. Warning symbols vary by vehicle; this generic indicator is not an ABS symbol guide.",
+  "body": [
+    {
+      "type": "h",
+      "text": "What does the ABS light mean?"
+    },
+    {
+      "type": "h",
+      "text": "ABS light alone or with the brake light: what is the difference?"
+    },
+    {
+      "type": "h",
+      "text": "Is it safe to drive with the ABS light on?"
+    },
+    {
+      "type": "h",
+      "text": "What causes the ABS light to come on?"
+    },
+    {
+      "type": "h",
+      "text": "What should you do when the ABS light comes on?"
+    },
+    {
+      "type": "h",
+      "text": "How Newby's handles ABS problems"
+    },
+    {
+      "type": "h",
+      "text": "Frequently asked questions"
+    },
+    {
+      "type": "h",
+      "text": "Get your ABS light checked in Henderson"
+    },
+    {
+      "type": "h",
+      "text": "Sources"
+    }
+  ],
+  "html": "<p>By the Newby's Automotive Center team. Published: January 1, 2027.</p>\n<p>An ABS light on your dashboard means the anti-lock braking system has found a fault. If it is the only light, your regular brakes should still work, but the anti-lock protection may not. If the red brake light is on too, treat it as a brake problem. Newby's offers <a href=\"https://www.newbysautomotive.com/services/brake-repair\">ABS diagnostics and brake repair</a> in Henderson.</p>\n<aside><p><strong>Key takeaways</strong></p>\n<ul>\n<li>ABS keeps your wheels from locking and skidding when you brake hard. The light means that help may not be there.</li>\n<li>AAA says that with the ABS light on, your regular brakes should work, but the added safety of ABS will not be available.</li>\n<li>The ABS light and the red brake light together are more serious. Chevrolet says that combination means ABS is not working and there is a problem with the regular brakes.</li>\n<li>AAA lists causes from a bad sensor or a cut sensor wire to a bad wheel bearing. The light alone does not tell you which one.</li>\n<li>Do not wait it out. AAA's advice is to see a professional as soon as possible.</li>\n</ul></aside>\n<h2 id=\"what-does-the-abs-light-mean\">What does the ABS light mean?</h2>\n<p>It means the car's anti-lock braking system has a problem and may be switched off. AAA explains that ABS is a safety feature that keeps your wheels from locking and skidding when heavy brake pressure is applied, which gives you more control when you need it most.</p>\n<p>When the light comes on, <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/series/the-extra-mile-magazine/a-warning-light-road-map\">AAA's warning-light road map</a> says the system can no longer adjust the brakes in an emergency or on a slippery surface to help you keep control. Your regular brakes should still work. What you lose is the anti-lock help in a hard stop.</p>\n<p>The ABS light is one of many dashboard symbols. For the others, see our guide to <a href=\"https://www.newbysautomotive.com/car-care-tips/warning-lights-explained-what-your-dashboard-is-telling-you\">what your dashboard warning lights are telling you</a>.</p>\n<h2 id=\"abs-light-alone-or-with-the-brake-light-what-is-the-difference\">ABS light alone or with the brake light: what is the difference?</h2>\n<p>The difference is whether your regular brakes may be affected. Read which lights are on before you decide what to do next. This table uses <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.chevrolet.com/support/vehicle/dashboard-lights-signals/warning-lights\">Chevrolet's owner support guidance</a>, so check your own owner's manual for your car's exact symbols and steps.</p>\n<table>\n<thead>\n<tr>\n  <th>What you see</th>\n  <th>What it means</th>\n  <th>What to do</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n  <td>ABS light flashes when you start the car</td>\n  <td>On Chevrolet vehicles, this is expected when you turn the vehicle on</td>\n  <td>Watch for it coming on while you drive (next row)</td>\n</tr>\n<tr>\n  <td>ABS light comes on while driving, and no other brake light is on</td>\n  <td>Regular brakes are working, but ABS is not</td>\n  <td>Book service soon</td>\n</tr>\n<tr>\n  <td>ABS light and the red brake warning light are both on</td>\n  <td>ABS is not working and there is a problem with the regular brakes</td>\n  <td>Pull over when it is safe and get the car checked</td>\n</tr>\n<tr>\n  <td>Red brake warning light stays on</td>\n  <td>There is a problem with the brakes, or the brake fluid may be low</td>\n  <td>Stop carefully when it is safe; if the light stays on, have the car towed</td>\n</tr>\n</tbody>\n</table>\n<p>Chevrolet adds that when the brake system warning light comes on while you drive, the brake pedal may be harder to push and the car may take longer to stop. That is why the brake light changes the answer.</p>\n<h2 id=\"is-it-safe-to-drive-with-the-abs-light-on\">Is it safe to drive with the ABS light on?</h2>\n<p>With only the ABS light on, you can usually still brake normally, but you should not put off service. AAA says that when your ABS light comes on, it is best to see a professional as soon as possible. Chevrolet says that if the light comes on while you are driving, the vehicle needs service.</p>\n<p>Until then, remember what is missing. In a hard stop or on a slick road, the wheels no longer have the anti-lock help that keeps them from locking and skidding.</p>\n<p>AAA's road map adds a rule of thumb on color: amber warnings, like the ABS light, need attention, but action can be delayed; call to make a service appointment that day. Red warnings need immediate action.</p>\n<p>If the red brake warning light is on as well, the answer changes. Chevrolet's guidance is to pull over as soon as it is safe, stop carefully, and have the car towed for service if the light stays on once you stop.</p>\n<h2 id=\"what-causes-the-abs-light-to-come-on\">What causes the ABS light to come on?</h2>\n<p>Several different faults can set the same light. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/warning-lights\">AAA's dashboard light guide</a> lists these possibilities:</p>\n<ul>\n<li>the system is disabled</li>\n<li>a wheel sensor is bad</li>\n<li>the wire to a sensor has been cut</li>\n<li>a wheel bearing is bad</li>\n</ul>\n<p><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/do-not-ignore-these-dashboard-lights\">AAA also notes</a> that the cause can be as minor as a bad sensor or as serious as faulty wheel bearings, and that the light should never be ignored.</p>\n<p>Because the light looks the same for each of these, guessing at parts is a poor plan. A technician checks the system to find which part set the light.</p>\n<figure><img src=\"/photos/blog/abs-light-on-brake-hub.webp\" width=\"1600\" height=\"900\" alt=\"Brake rotor, caliper and wheel hub on a raised car with the wheel removed\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:1rem\" /><figcaption style=\"font-size:0.875rem\">AI-generated general illustration; not a vehicle or repair at Newby’s. Not a repair diagram or sensor-identification guide.</figcaption></figure>\n<h2 id=\"what-should-you-do-when-the-abs-light-comes-on\">What should you do when the ABS light comes on?</h2>\n<p>A few simple steps keep you safe and help the shop find the problem faster:</p>\n<ol>\n<li><strong>Check for the red brake light.</strong> If it is on with the ABS light, treat it as a brake problem and follow the steps in the table above.</li>\n<li><strong>Note when it came on.</strong> Write down whether it appeared at startup or while driving, and whether it stays on or comes and goes.</li>\n<li><strong>Notice how the brakes feel.</strong> A pedal that feels harder to push, or a car that takes longer to stop, matters to the technician.</li>\n<li><strong>Check your owner's manual.</strong> It shows your car's exact warning symbols and what the maker says to do.</li>\n<li><strong>Schedule an inspection.</strong> Do not wait for the light to go out on its own.</li>\n</ol>\n<p>If you also hear noise when you stop, our post on <a href=\"https://www.newbysautomotive.com/car-care-tips/why-are-my-brakes-squeaking\">why brakes squeak</a> explains what different sounds can mean.</p>\n<figure><img src=\"/photos/blog/abs-light-on-owner-manual.webp\" width=\"1600\" height=\"900\" alt=\"Hand holding an open booklet inside a parked car\" loading=\"lazy\" style=\"width:100%;height:auto;border-radius:1rem\" /><figcaption style=\"font-size:0.875rem\">AI-generated general illustration; not a vehicle or repair at Newby’s. Consult your vehicle’s actual owner’s manual.</figcaption></figure>\n<h2 id=\"how-newbys-handles-abs-problems\">How Newby's handles ABS problems</h2>\n<p>Newby's brake service page lists &quot;Dashboard ABS or brake warning light&quot; as one of the signs you may need brake service. The services it includes are &quot;Full brake system inspection&quot; and &quot;ABS (anti-lock) diagnostics &amp; repair&quot;, along with brake pad and rotor replacement, caliper service and a brake fluid flush.</p>\n<p>For more on how today's brake systems are checked, read about <a href=\"https://www.newbysautomotive.com/car-care-tips/exploring-advanced-techniques-in-brake-system-repairs\">advanced techniques in brake system repairs</a>.</p>\n<h2 id=\"frequently-asked-questions\">Frequently asked questions</h2>\n<h3>Can I drive with the ABS light on?</h3>\n<p>If the ABS light is the only light on, Chevrolet says your regular brakes are working, but not the ABS. You lose the anti-lock help in a hard stop, so have the car checked as soon as you can. If the red brake light is also on, pull over when it is safe and follow your owner's manual.</p>\n<h3>Why are my ABS light and brake light both on?</h3>\n<p>Chevrolet says that when both lights are on, ABS is not working and there is a problem with the regular brakes. Its brake light guidance also notes that low brake fluid can turn on the brake warning light. Have the car inspected before you keep driving it.</p>\n<h3>Will the ABS light turn off by itself?</h3>\n<p>Do not count on it, and do not wait for it. AAA says ABS warning lights should never be ignored and need a mechanic's attention. Tell the technician when the light was on so the system can be checked.</p>\n<h3>Is the ABS light yellow or red?</h3>\n<p>AAA's road map lists the ABS light among the amber warnings and the brake warning light among the red ones. Amber means call for a service appointment that day; red means act now. Your owner's manual shows the exact colors and symbols for your car.</p>\n<h2 id=\"get-your-abs-light-checked-in-henderson\">Get your ABS light checked in Henderson</h2>\n<p>If your ABS light or brake light is on, call Newby's Automotive Center at <a href=\"tel:+17028979667\">(702) 897-9667</a> or <a href=\"https://www.newbysautomotive.com/contact\">request an appointment</a>. Tell us which lights are on and when they came on, so the technician knows where to start.</p>\n<h2 id=\"sources\">Sources</h2>\n<ul>\n<li>AAA The Extra Mile Magazine (James MacPherson, July 8, 2026). A Warning-Light Road Map. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/series/the-extra-mile-magazine/a-warning-light-road-map\">https://cluballiance.aaa.com/the-extra-mile/series/the-extra-mile-magazine/a-warning-light-road-map</a> (retrieved 2026-12-04)</li>\n<li>AAA The Extra Mile (Matt Hill, November 27, 2019). Your Guide to Dashboard Warning Lights. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/warning-lights\">https://cluballiance.aaa.com/the-extra-mile/advice/car/warning-lights</a> (retrieved 2026-12-04)</li>\n<li>AAA The Extra Mile (Matt Hill, November 16, 2021). Do Not Ignore These Dashboard Lights. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://cluballiance.aaa.com/the-extra-mile/advice/car/do-not-ignore-these-dashboard-lights\">https://cluballiance.aaa.com/the-extra-mile/advice/car/do-not-ignore-these-dashboard-lights</a> (retrieved 2026-12-04)</li>\n<li>Chevrolet. Identify Warning Lights. <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.chevrolet.com/support/vehicle/dashboard-lights-signals/warning-lights\">https://www.chevrolet.com/support/vehicle/dashboard-lights-signals/warning-lights</a> (retrieved 2026-12-04)</li>\n<li>Newby's Automotive Center. Brake Repair &amp; Service in Henderson, NV. <a href=\"https://www.newbysautomotive.com/services/brake-repair\">https://www.newbysautomotive.com/services/brake-repair</a> (retrieved 2026-12-04)</li>\n</ul>\n",
+  "seoTitle": "ABS Light On? What It Means and When to Stop Driving",
+  "seoDescription": "Your ABS light is on. Learn what it means, how it differs from the red brake light, common causes, and when to get your brakes checked in Henderson.",
+  "schemaType": "BlogPosting",
+  "faqs": [
+    {
+      "question": "Can I drive with the ABS light on?",
+      "answer": "If the ABS light is the only light on, Chevrolet says your regular brakes are working, but not the ABS. You lose the anti-lock help in a hard stop, so have the car checked as soon as you can. If the red brake light is also on, pull over when it is safe and follow your owner's manual."
+    },
+    {
+      "question": "Why are my ABS light and brake light both on?",
+      "answer": "Chevrolet says that when both lights are on, ABS is not working and there is a problem with the regular brakes. Its brake light guidance also notes that low brake fluid can turn on the brake warning light. Have the car inspected before you keep driving it."
+    },
+    {
+      "question": "Will the ABS light turn off by itself?",
+      "answer": "Do not count on it, and do not wait for it. AAA says ABS warning lights should never be ignored and need a mechanic's attention. Tell the technician when the light was on so the system can be checked."
+    },
+    {
+      "question": "Is the ABS light yellow or red?",
+      "answer": "AAA's road map lists the ABS light among the amber warnings and the brake warning light among the red ones. Amber means call for a service appointment that day; red means act now. Your owner's manual shows the exact colors and symbols for your car."
+    }
+  ]
+},
 {
   "slug": "power-steering-fluid-leak",
   "title": "Power Steering Fluid Leak: Signs, Causes and What to Do",

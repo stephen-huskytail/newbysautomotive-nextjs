@@ -195,6 +195,7 @@ export default async function ArticlePage({
             <div className="relative aspect-[16/9] overflow-hidden rounded-2xl shadow-[var(--shadow-card)]">
               <Image src={a.photo} alt={a.photoAlt} fill priority sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" />
             </div>
+            {a.photoCaption && <p className="mt-2 text-sm italic text-steel">{a.photoCaption}</p>}
 
             {/* Mobile TOC */}
             {headings.length > 1 && (
